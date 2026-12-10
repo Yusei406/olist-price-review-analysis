@@ -1,0 +1,8 @@
+data/raw/
+data/*.zip
+data/*.duckdb*
+__pycache__/
+.venv/
+*.pyc
+*.zip
+.DS_Store

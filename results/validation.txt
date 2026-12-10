@@ -1,0 +1,1 @@
+PASS: SHA-256 inputs; unique orders/items; 85,841 base orders; 124 candidate groups; all 12 scenario group statistics and summary estimands independently reconstructed from raw CSVs with pandas.

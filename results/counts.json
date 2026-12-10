@@ -1,0 +1,14 @@
+{
+  "orders": 99441,
+  "items": 112650,
+  "reviews": 99224,
+  "distinct_reviews": 99224,
+  "single_reviews": 98126,
+  "single_items": 88863,
+  "analysis_base": 85841,
+  "group_profile": 29835,
+  "delivered_orders": 96478,
+  "multi_review_orders": 547,
+  "variable_price_groups": 4741,
+  "variable_price_orders": 41333
+}
